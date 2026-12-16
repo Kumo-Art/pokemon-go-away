@@ -24,3 +24,14 @@ The list of pests comes from a public API. Nothing in here is finished.
 ## loading.tsx
 - The file name is fixed. Next.js looks for it next to the page
 - Shown while the page is still waiting for its data
+
+
+
+## Dynamic Routes
+- A folder in Brackets, `[name]`, matches anything in that spot. This is a Dynamic route
+- The matched part arrives in `params`, under the same word that is in the brackets
+- `params` is a Promise. Await it before accessing it
+
+
+## Group Folders
+- (pages) folder inside app folder is for grouping pages without creating a bunch of folders
